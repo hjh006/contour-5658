@@ -1,0 +1,2 @@
+﻿shot,start_frame,end_frame_inclusive,frames,fps,seconds,resolution,scene,camera,source,frames_path,silent_master,sound_master,audio,preview,cover,software,external_image_post,simulation,action
+SH010,1,336,336,24,14.000,1280x720,SH010 | Contour,Camera,01_project/Contour.blend,04_render/SH010/SH010_%04d.png,07_output/Contour-Silent.mp4,07_output/Contour-Sound.mp4,06_audio/Contour-SFX.wav,08_preview/SH010.mp4,08_preview/Contour-Cover.png,Blender 4.3.2,none,none,1–48 玻璃和底壳，49–108 贴近电极，109–220 斜向扫光，221–240 展示整机，241–288 自检，289–336 归零后弧线缓推。
