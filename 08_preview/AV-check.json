@@ -1,0 +1,162 @@
+{
+  "silent": {
+    "file": "07_output/Contour-Silent.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "avg_frame_rate": "24/1",
+          "time_base": "1/12288",
+          "start_time": "0.000000",
+          "duration_ts": 172032,
+          "duration": "14.000000",
+          "bit_rate": "3389966",
+          "nb_read_frames": "336"
+        }
+      ],
+      "format": {
+        "duration": "14.000000",
+        "size": "5937415"
+      }
+    },
+    "video_packets": 336,
+    "video_packet_table_sha256": "d96a61bfc38be4a7e5199362131e9cbf4111a3858ffb292c12dd9409bceacbaa",
+    "all_decoded_frames_sha256": "SHA256=5f547bad495261b4755dca69c99d1ce2d0cbed2876dba3388721fb228bec0c25",
+    "first_frame_start_s": 0.0,
+    "last_frame_start_s": 13.958333333333334,
+    "last_frame_end_s": 14.0
+  },
+  "sound": {
+    "file": "07_output/Contour-Sound.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "avg_frame_rate": "24/1",
+          "time_base": "1/12288",
+          "start_time": "0.000000",
+          "duration_ts": 172032,
+          "duration": "14.000000",
+          "bit_rate": "3389966",
+          "nb_read_frames": "336"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "start_time": "0.000000",
+          "duration_ts": 672000,
+          "duration": "14.000000",
+          "bit_rate": "263831",
+          "nb_read_frames": "657"
+        }
+      ],
+      "format": {
+        "duration": "14.000000",
+        "size": "6406025"
+      }
+    },
+    "video_packets": 336,
+    "video_packet_table_sha256": "d96a61bfc38be4a7e5199362131e9cbf4111a3858ffb292c12dd9409bceacbaa",
+    "all_decoded_frames_sha256": "SHA256=5f547bad495261b4755dca69c99d1ce2d0cbed2876dba3388721fb228bec0c25",
+    "first_frame_start_s": 0.0,
+    "last_frame_start_s": 13.958333333333334,
+    "last_frame_end_s": 14.0
+  },
+  "video_packet_payloads_and_times_identical": true,
+  "wav": {
+    "path": "06_audio/Contour-SFX.wav",
+    "samples_per_channel": 672000,
+    "decoder_padding_outside_track": 0,
+    "decoded_padding_peak": 0,
+    "levels": {
+      "input_i": -19.91,
+      "input_tp": -6.12,
+      "input_lra": 5.1
+    },
+    "full_scale_samples": 0,
+    "first_20ms_peak_dbfs": -160.0,
+    "last_20ms_peak_dbfs": -138.4738,
+    "max_step": 0.05689096450805664,
+    "peak_dbfs": -6.1173,
+    "stereo_correlation": 0.96482
+  },
+  "aac": {
+    "path": "07_output/Contour-Sound.mp4",
+    "samples_per_channel": 672000,
+    "decoder_padding_outside_track": 768,
+    "decoded_padding_peak": 0.0,
+    "levels": {
+      "input_i": -19.91,
+      "input_tp": -6.13,
+      "input_lra": 5.1
+    },
+    "full_scale_samples": 0,
+    "first_20ms_peak_dbfs": -160.0,
+    "last_20ms_peak_dbfs": -128.2916,
+    "max_step": 0.05640234425663948,
+    "peak_dbfs": -6.1306,
+    "stereo_correlation": 0.96496,
+    "sample_lag_vs_master": 0,
+    "correlation_vs_master": 0.99999191,
+    "events": [
+      {
+        "cue_frame": 125,
+        "sample": 248000,
+        "seconds": 5.1666667,
+        "AAC_lag_samples": 0,
+        "correlation": 0.99999494
+      },
+      {
+        "cue_frame": 142,
+        "sample": 282000,
+        "seconds": 5.875,
+        "AAC_lag_samples": 0,
+        "correlation": 0.99999431
+      },
+      {
+        "cue_frame": 160,
+        "sample": 318000,
+        "seconds": 6.625,
+        "AAC_lag_samples": 0,
+        "correlation": 0.9999881
+      },
+      {
+        "cue_frame": 175,
+        "sample": 348000,
+        "seconds": 7.25,
+        "AAC_lag_samples": 0,
+        "correlation": 0.99998118
+      },
+      {
+        "cue_frame": 241,
+        "sample": 480000,
+        "seconds": 10.0,
+        "AAC_lag_samples": 0,
+        "correlation": 0.99999037
+      },
+      {
+        "cue_frame": 289,
+        "sample": 576000,
+        "seconds": 12.0,
+        "AAC_lag_samples": 0,
+        "correlation": 0.99999823
+      }
+    ]
+  },
+  "method": "Compare H.264 packet timestamps, durations, payloads and whole decoded video. Audio alignment from correlation on stereo fold-down over programme and in [-150,+250] ms windows around each design cue. AAC tail samples outside the 14 s edit list excluded. Source is advertising sound design, not device audio."
+}

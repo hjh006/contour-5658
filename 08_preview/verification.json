@@ -1,0 +1,230 @@
+{
+  "tools": {
+    "numpy": "2.3.5",
+    "python": "3.12.16",
+    "ffmpeg": "7.1.6-0+deb13u1",
+    "ffprobe": "7.1.6-0+deb13u1"
+  },
+  "png": {
+    "frames": 336,
+    "width": 1280,
+    "height": 720,
+    "channels": "RGB",
+    "bit_depth": 16,
+    "first": "04_render/SH010/SH010_0001.png",
+    "last": "04_render/SH010/SH010_0336.png",
+    "crc_all": true,
+    "bytes": 951796063,
+    "min_bytes": 2526389,
+    "max_bytes": 3319542
+  },
+  "main": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1280,
+    "height": 720,
+    "sample_aspect_ratio": "1:1",
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "time_base": "1/12288",
+    "start_time": "0.000000",
+    "duration": "14.000000",
+    "bit_rate": "3389966",
+    "nb_frames": "336",
+    "nb_read_frames": "336",
+    "file": "Contour-Silent.mp4",
+    "bytes": 5937415,
+    "stream_count": 1,
+    "pts_verified": true,
+    "container_seconds": 14.0,
+    "decode_matrix": "bt709",
+    "decode_range": "tv"
+  },
+  "preview": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 640,
+    "height": 360,
+    "sample_aspect_ratio": "1:1",
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "time_base": "1/12288",
+    "start_time": "0.000000",
+    "duration": "14.000000",
+    "bit_rate": "222837",
+    "nb_frames": "336",
+    "nb_read_frames": "336",
+    "file": "SH010.mp4",
+    "bytes": 394864,
+    "stream_count": 1,
+    "pts_verified": true,
+    "container_seconds": 14.0,
+    "decode_matrix": "bt709",
+    "decode_range": "tv"
+  },
+  "comparison": {
+    "frames": 336,
+    "pooled_psnr_db": 48.2555,
+    "mae": {
+      "mean": 0.659547,
+      "p95": 0.765355,
+      "max": 0.78675,
+      "peak_frame": 74
+    },
+    "max_absolute_error": {
+      "mean": 21.718872,
+      "p95": 26.889105,
+      "max": 46.844357,
+      "peak_frame": 171
+    },
+    "rmse": {
+      "mean": 0.979506,
+      "p95": 1.164819,
+      "max": 1.208758,
+      "peak_frame": 76
+    }
+  },
+  "motion": {
+    "png_delta": {
+      "mean": 3.120659,
+      "p95": 10.651146,
+      "max": 12.797982,
+      "peak_frame": 73
+    },
+    "main_delta": {
+      "mean": 3.21657,
+      "p95": 10.678746,
+      "max": 12.841376,
+      "peak_frame": 73
+    },
+    "luma_accel": {
+      "mean": 0.037399,
+      "p95": 0.183744,
+      "max": 0.338135,
+      "peak_frame": 73
+    },
+    "max_block_accel": {
+      "mean": 4.054014,
+      "p95": 14.959874,
+      "max": 28.671481,
+      "peak_frame": 75
+    }
+  },
+  "clipping": {
+    "png_clip_any_pct": {
+      "mean": 0.0,
+      "p95": 0.0,
+      "max": 0.0,
+      "peak_frame": 1
+    },
+    "png_clip_white_pct": {
+      "mean": 0.0,
+      "p95": 0.0,
+      "max": 0.0,
+      "peak_frame": 1
+    },
+    "png_clip_black_pct": {
+      "mean": 0.005513,
+      "p95": 0.031114,
+      "max": 0.101454,
+      "peak_frame": 65
+    },
+    "main_clip_any_pct": {
+      "mean": 0.000202,
+      "p95": 0.001302,
+      "max": 0.001953,
+      "peak_frame": 288
+    },
+    "main_clip_white_pct": {
+      "mean": 0.0,
+      "p95": 0.0,
+      "max": 0.0,
+      "peak_frame": 1
+    },
+    "main_clip_black_pct": {
+      "mean": 0.018746,
+      "p95": 0.09573,
+      "max": 0.471571,
+      "peak_frame": 65
+    }
+  },
+  "review_frames": {
+    "png_repeat": [],
+    "main_repeat": [],
+    "preview_repeat": [],
+    "motion_spike": [],
+    "luma_accel_over_1": [],
+    "block_accel_over_10": [
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      81,
+      82,
+      83,
+      84,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      118,
+      134,
+      138,
+      139,
+      141,
+      291
+    ],
+    "top_5_delta": [
+      73,
+      74,
+      72,
+      71,
+      75
+    ],
+    "top_5_mae": [
+      74,
+      64,
+      62,
+      76,
+      66
+    ]
+  },
+  "method": [
+    "1-based frames. RGB code values 0 to 255, from full-frame RGB48 / 257. No transfer-function conversion.",
+    "BT.709 matrix; if untagged assume limited YUV and BT.709. Main vs PNG by PTS order. Preview checked for stream, timing, decode and repeats only.",
+    "Delta = mean absolute RGB change vs previous frame. Repeat = exact consecutive RGB48 match. Motion spike = PNG delta > 1 and > 3x median of up to 5 neighbors on each side.",
+    "Luma = BT.709 weighted RGB codes. Accel = absolute central second difference of frame mean or maximum across 16x9 block means. Endpoints blank.",
+    "Clip percentages are pixels at any channel maximum, all maximum or all zero. Statistics cover every applicable frame.",
+    "Review frames are prompts for visual inspection. Camera motion, intentional illumination or compression may also trigger them."
+  ],
+  "format_and_decode_pass": true
+}

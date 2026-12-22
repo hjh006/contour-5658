@@ -1,0 +1,433 @@
+{
+  "blender": "4.3.2",
+  "scene": "SH010 | Contour",
+  "objects": 56,
+  "mesh_objects": 49,
+  "objects_including_studio": [
+    "STRIP  /  sweep centre    •    translate X",
+    "COVE  /  world sample point",
+    "A   /   high side silk",
+    "B   /   warm bounce",
+    "Camera",
+    "01   |   Moulding   •   underside recess",
+    "02   |   Upper case   •   part line",
+    "03   |   Optical gasket",
+    "F1   |   Isolator",
+    "F1   |   Grip   •   Ø40",
+    "F2   |   Isolator",
+    "F2   |   Grip   •   Ø40",
+    "F3   |   Isolator",
+    "F3   |   Grip   •   Ø40",
+    "F4   |   Isolator",
+    "F4   |   Grip   •   Ø40",
+    "Service   |   Cover reveal",
+    "Service   |   Battery cover",
+    "04   |   Polished glass   •   6 mm",
+    "E1   |   Electrode   •   Ø58",
+    "E2   |   Electrode   •   Ø58",
+    "E3   |   Electrode   •   Ø58",
+    "E4   |   Electrode   •   Ø58",
+    "D0   |   A",
+    "D0   |   B",
+    "D0   |   C",
+    "D0   |   D",
+    "D0   |   E",
+    "D0   |   F",
+    "D0   |   G",
+    "D1   |   A",
+    "D1   |   B",
+    "D1   |   C",
+    "D1   |   D",
+    "D1   |   E",
+    "D1   |   F",
+    "D1   |   G",
+    "D2   |   A",
+    "D2   |   B",
+    "D2   |   C",
+    "D2   |   D",
+    "D2   |   E",
+    "D2   |   F",
+    "D2   |   G",
+    "D3   |   A",
+    "D3   |   B",
+    "D3   |   C",
+    "D3   |   D",
+    "D3   |   E",
+    "D3   |   F",
+    "D3   |   G",
+    "Unit    |    k",
+    "Unit    |    g1",
+    "Decimal",
+    "Stage    |    Satin cove",
+    "Stage   |   Infinity return"
+  ],
+  "materials": [
+    "C1   /   Satin graphite",
+    "C2   /   Pressure pad",
+    "C3   /   Shadow gasket",
+    "G1   /   Obsidian    •    moving softbox",
+    "G2   /   Flint    •    polished arris",
+    "G3   /   Smoke    •    optical edge",
+    "L1   /   Bulb test    •    10s to 12s",
+    "L2   /   Standby    •    10s to end",
+    "M1   /   Directional satin steel",
+    "M2   /   Diamond cut edge",
+    "S1   /   Silver to ink cyclorama"
+  ],
+  "populated_slots": true,
+  "invalid_meshes": [],
+  "non_manifold_solid_parts": [],
+  "excluded_solid_test": "LED projection planes and studio surfaces",
+  "library_count": 0,
+  "script_texts": 0,
+  "linked_images": [],
+  "external_fonts": 0,
+  "blend_paths": [],
+  "missing_external_resources": 0,
+  "simulation_modifiers": 0,
+  "bounds_mm": {
+    "min_mm": [
+      -150.0,
+      -150.0,
+      0.0
+    ],
+    "max_mm": [
+      150.0,
+      150.0,
+      24.55
+    ],
+    "size_mm": [
+      300.0,
+      300.0,
+      24.55
+    ]
+  },
+  "components": {
+    "02": {
+      "min_mm": [
+        -144.38,
+        -144.38,
+        0.0
+      ],
+      "max_mm": [
+        144.38,
+        144.38,
+        18.37
+      ],
+      "size_mm": [
+        288.76,
+        288.76,
+        18.37
+      ]
+    },
+    "03": {
+      "min_mm": [
+        -150.0,
+        -150.0,
+        18.37
+      ],
+      "max_mm": [
+        150.0,
+        150.0,
+        24.37
+      ],
+      "size_mm": [
+        300.0,
+        300.0,
+        6.0
+      ]
+    },
+    "04": {
+      "min_mm": [
+        -119.0,
+        -119.0,
+        24.37
+      ],
+      "max_mm": [
+        119.0,
+        119.0,
+        24.55
+      ],
+      "size_mm": [
+        238.0,
+        238.0,
+        0.18
+      ]
+    },
+    "05": {
+      "min_mm": [
+        -29.94,
+        95.61,
+        24.385
+      ],
+      "max_mm": [
+        43.25,
+        117.94,
+        24.39
+      ],
+      "size_mm": [
+        73.19,
+        22.33,
+        0.005
+      ]
+    }
+  },
+  "contacts": {
+    "E1   |   Electrode   •   Ø58": {
+      "min_mm": [
+        -119.0,
+        -119.0,
+        24.37
+      ],
+      "max_mm": [
+        -61.0,
+        -61.0,
+        24.55
+      ],
+      "size_mm": [
+        58.0,
+        58.0,
+        0.18
+      ],
+      "air_gap_to_glass_mm": 0.0,
+      "top_step_mm": 0.18,
+      "bevel_run_mm": 0.1044
+    },
+    "E2   |   Electrode   •   Ø58": {
+      "min_mm": [
+        -119.0,
+        61.0,
+        24.37
+      ],
+      "max_mm": [
+        -61.0,
+        119.0,
+        24.55
+      ],
+      "size_mm": [
+        58.0,
+        58.0,
+        0.18
+      ],
+      "air_gap_to_glass_mm": 0.0,
+      "top_step_mm": 0.18,
+      "bevel_run_mm": 0.1044
+    },
+    "E3   |   Electrode   •   Ø58": {
+      "min_mm": [
+        61.0,
+        -119.0,
+        24.37
+      ],
+      "max_mm": [
+        119.0,
+        -61.0,
+        24.55
+      ],
+      "size_mm": [
+        58.0,
+        58.0,
+        0.18
+      ],
+      "air_gap_to_glass_mm": 0.0,
+      "top_step_mm": 0.18,
+      "bevel_run_mm": 0.1044
+    },
+    "E4   |   Electrode   •   Ø58": {
+      "min_mm": [
+        61.0,
+        61.0,
+        24.37
+      ],
+      "max_mm": [
+        119.0,
+        119.0,
+        24.55
+      ],
+      "size_mm": [
+        58.0,
+        58.0,
+        0.18
+      ],
+      "air_gap_to_glass_mm": 0.0,
+      "top_step_mm": 0.18,
+      "bevel_run_mm": 0.1044
+    },
+    "F1   |   Grip   •   Ø40": {
+      "min_mm": [
+        -132.4,
+        -132.4,
+        0.0
+      ],
+      "max_mm": [
+        -91.6,
+        -91.6,
+        1.72
+      ],
+      "size_mm": [
+        40.8,
+        40.8,
+        1.72
+      ],
+      "actual_ground_diameter_mm": 40.0
+    },
+    "F2   |   Grip   •   Ø40": {
+      "min_mm": [
+        -132.4,
+        91.6,
+        0.0
+      ],
+      "max_mm": [
+        -91.6,
+        132.4,
+        1.72
+      ],
+      "size_mm": [
+        40.8,
+        40.8,
+        1.72
+      ],
+      "actual_ground_diameter_mm": 40.0
+    },
+    "F3   |   Grip   •   Ø40": {
+      "min_mm": [
+        91.6,
+        -132.4,
+        0.0
+      ],
+      "max_mm": [
+        132.4,
+        -91.6,
+        1.72
+      ],
+      "size_mm": [
+        40.8,
+        40.8,
+        1.72
+      ],
+      "actual_ground_diameter_mm": 40.0
+    },
+    "F4   |   Grip   •   Ø40": {
+      "min_mm": [
+        91.6,
+        91.6,
+        0.0
+      ],
+      "max_mm": [
+        132.4,
+        132.4,
+        1.72
+      ],
+      "size_mm": [
+        40.8,
+        40.8,
+        1.72
+      ],
+      "actual_ground_diameter_mm": 40.0
+    }
+  },
+  "camera": {
+    "name": "CameraAction",
+    "curves": 6,
+    "samples": [
+      85,
+      85,
+      85,
+      85,
+      85,
+      85
+    ]
+  },
+  "strip": {
+    "name": "STRIP  /  sweep centre    •    translate XAction",
+    "curves": 3,
+    "samples": [
+      85,
+      85,
+      85
+    ]
+  },
+  "display_curves": [
+    {
+      "name": "Shader NodetreeAction",
+      "curves": 1,
+      "samples": [
+        7
+      ]
+    },
+    {
+      "name": "Shader NodetreeAction.001",
+      "curves": 1,
+      "samples": [
+        7
+      ]
+    }
+  ],
+  "lens_mm": 76.0,
+  "dof": false,
+  "frame_range": [
+    1,
+    336
+  ],
+  "fps": 24,
+  "resolution": [
+    1280,
+    720
+  ],
+  "output": "//../04_render/SH010/SH010_",
+  "format": [
+    "PNG",
+    "RGB",
+    "16"
+  ],
+  "samples": 36,
+  "engine": "CYCLES",
+  "view_transform": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "exposure": 0.0,
+  "gamma": 1.0,
+  "shutter": 0.27000001072883606,
+  "read_only_source": true,
+  "adaptive": true,
+  "threshold": 0.03200000151991844,
+  "minimum_samples": 5,
+  "filter_width": 1.909999966621399,
+  "delivery_scene_sha256": "64af7a794e76d335e2dc6a5f737225355ec539bc844724db2aac3c9d879336d1",
+  "test_environment": "Same computer, empty project root, new Blender --factory-startup process. Source copied without assets or startup file. Re-render with native -f 1,48,80,168,336.",
+  "comparison": "SHA-256 over original PNG IHDR, IDAT and IEND chunks including CRC, excludes metadata",
+  "rerender": {
+    "1": {
+      "reference": "0ba53da6ed3cfa69d141f79dd2804738e9a0d7285d07c11f6e1bfad41a5ba3d8",
+      "relocated": "0ba53da6ed3cfa69d141f79dd2804738e9a0d7285d07c11f6e1bfad41a5ba3d8",
+      "match": true
+    },
+    "48": {
+      "reference": "ce9fd046da63e3a75572f25867cae22a31b204feaacc5231c4c2b818dfd1d397",
+      "relocated": "ce9fd046da63e3a75572f25867cae22a31b204feaacc5231c4c2b818dfd1d397",
+      "match": true
+    },
+    "80": {
+      "reference": "95c36aa1e81dba3b31b25853ba1b201894e2fa6cdd3db757c54732b6ef0c5d76",
+      "relocated": "95c36aa1e81dba3b31b25853ba1b201894e2fa6cdd3db757c54732b6ef0c5d76",
+      "match": true
+    },
+    "168": {
+      "reference": "80b450491325d718f21794365c6f90aa991fbd1e2135817516c5fc27e08bba24",
+      "relocated": "80b450491325d718f21794365c6f90aa991fbd1e2135817516c5fc27e08bba24",
+      "match": true
+    },
+    "336": {
+      "reference": "da996ddbd8af75e991251650d2bc82282db93cc7da7b89d5f79e91a3a6e46d45",
+      "relocated": "da996ddbd8af75e991251650d2bc82282db93cc7da7b89d5f79e91a3a6e46d45",
+      "match": true
+    }
+  },
+  "edit_test": {
+    "frame": 168,
+    "camera_x_offset_mm": 6.5,
+    "m1_emission_strength": 0.45,
+    "stored_in_separate_copy": true,
+    "render_sha256": "c6ee85f664d9928f3002f5ce14636558e6d099c5d37d896697c7dcb04451f594",
+    "image_changed": true
+  }
+}
