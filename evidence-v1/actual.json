@@ -1,0 +1,124 @@
+{
+  "frames": 336,
+  "png_crc": true,
+  "manifest": "0481397c57e7359759bf7cab4b95b8724171762090d8ea7a5422c0c6c6858bc8",
+  "manifest_rows": 362,
+  "project": "01_project/Contour.blend",
+  "project_sha256": "64af7a794e76d335e2dc6a5f737225355ec539bc844724db2aac3c9d879336d1",
+  "sums": "3fd8155f6b0b3f01cacbe5abf3e529a6c0d404bf978c89f258e1536cf4e9217b",
+  "third_party_creative_assets": 0,
+  "video_stream": "SHA256=2a6df0254eec9865a371a8d07885cabd01dc743934f5e9a8fd36c7c9de6eeb3c",
+  "media": {
+    "07_output/Contour-Silent.mp4": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "avg_frame_rate": "24/1",
+        "duration": "14.000000",
+        "nb_read_frames": "336"
+      }
+    ],
+    "07_output/Contour-Sound.mp4": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "avg_frame_rate": "24/1",
+        "duration": "14.000000",
+        "nb_read_frames": "336"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "duration": "14.000000",
+        "nb_read_frames": "657"
+      }
+    ],
+    "08_preview/SH010.mp4": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "24/1",
+        "duration": "14.000000",
+        "nb_read_frames": "336"
+      }
+    ]
+  },
+  "blender": {
+    "01_project/Contour.blend": [
+      {
+        "scene": "SH010 | Contour",
+        "first": 1,
+        "last": 336,
+        "camera_poses": 3,
+        "output": "//../04_render/SH010/SH010_",
+        "meshes": 51,
+        "materials": 11,
+        "engine": "CYCLES",
+        "device": "CPU",
+        "samples": 36,
+        "transform": "AgX",
+        "look": "AgX - Medium High Contrast",
+        "rigid_baked": false,
+        "cache": null
+      }
+    ]
+  },
+  "environment": {
+    "blender": "4.3.2",
+    "os": "Linux",
+    "arch": "x86_64",
+    "python": "3.12.16",
+    "ffmpeg": "7.1.6-0+deb13u1",
+    "ffprobe": "7.1.6-0+deb13u1"
+  },
+  "source_commit": "3fa239863867ab1596edb43799bfa2cd41618ef2",
+  "public_index_commit": "3fa239863867ab1596edb43799bfa2cd41618ef2",
+  "verified_utc": "2026-12-30T07:29:55+00:00",
+  "full_sequence_comparison": {
+    "Contour-Silent.mp4": {
+      "count": 336,
+      "PNG_RGB24_96x54_SHA256": "14a8b0c61d8d550d4a21018473f9f3384fea9ffcece0b049701b8f2eb3c146d0",
+      "MP4_RGB24_96x54_SHA256": "bc9990075d25566ed4f1c2328204f4584ec6dd60ae9506f2255e4153a99bb1ea",
+      "mean_MAE": 2.0424,
+      "max_frame_MAE": 2.1558,
+      "peak_frame": 109
+    },
+    "Contour-Sound.mp4": {
+      "count": 336,
+      "PNG_RGB24_96x54_SHA256": "14a8b0c61d8d550d4a21018473f9f3384fea9ffcece0b049701b8f2eb3c146d0",
+      "MP4_RGB24_96x54_SHA256": "bc9990075d25566ed4f1c2328204f4584ec6dd60ae9506f2255e4153a99bb1ea",
+      "mean_MAE": 2.0424,
+      "max_frame_MAE": 2.1558,
+      "peak_frame": 109
+    }
+  },
+  "png": "1280x720 RGB16, 24/1, contiguous 1..336, all PNG chunk CRCs verified",
+  "sha256sum_lines": 363,
+  "total_including_checksum": 364,
+  "recorded_rerenders": [
+    "1",
+    "48",
+    "80",
+    "168",
+    "336"
+  ],
+  "mesh_counts": {
+    "case": 13,
+    "glass": 1,
+    "steel": 4,
+    "segments": 31,
+    "studio": 2,
+    "mesh_total": 51,
+    "scene_objects": 56
+  },
+  "measurement_scope": "Fresh directories and Blender processes on one Linux host. Recorded rerenders are original records only. No new renders or physical machine transfer."
+}
